@@ -1,0 +1,38 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.so
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+dist/
+build/
+.venv/
+venv/
+env/
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
+
+# Local config (contains secrets)
+datachef.config.json
+
+# Local runtime / demo artifacts
+.gradio/
+models/
+
+# Runtime outputs
+data/processed/
+data/code/
+data/plan/
+data/code-verifier/
+data/data-verifier/
+
+# Jupyter / notebooks
+.ipynb_checkpoints/

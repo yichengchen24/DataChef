@@ -1,0 +1,39 @@
+{
+  "default_base_url": "https://api.openai.com/v1",
+  "default_api_key": "YOUR_API_KEY",
+  "planner_default_model": "DataChef-32B",
+  "coder_default_model": "DataChef-32B",
+  "model_endpoints": {
+    "DataChef-32B": {
+      "base_url": "http://localhost:8000/v1",
+      "api_key": "YOUR_LOCAL_API_KEY",
+      "max_concurrency": 4
+    },
+    "gpt-oss-120b": {
+      "base_url": "http://localhost:8000/v1",
+      "api_key": "YOUR_LOCAL_API_KEY",
+      "max_concurrency": 8
+    },
+    "qwen3-235b-2507-thinking": {
+      "base_url": "http://localhost:8001/v1",
+      "api_key": "YOUR_LOCAL_API_KEY",
+      "max_concurrency": 4
+    }
+  },
+  "aidp": {
+    "model": "qwen3-next-80b",
+    "temperature": 0.7,
+    "top_p": 0.95,
+    "max_tokens": 32768,
+    "max_concurrency": 64
+  },
+  "code_verifier_python_bin": "/usr/bin/python3",
+  "data_verifier": {
+    "model": "gpt-oss-120b",
+    "max_concurrency": 32,
+    "max_tokens": 8192,
+    "temperature": 0.0,
+    "top_p": 0.95,
+    "try_num": 3
+  }
+}
