@@ -1,8 +1,8 @@
 # DataChef: Cooking Up Optimal Data Recipes for LLM Adaptation via Reinforcement Learning
 
-🤗 [HF Models](https://huggingface.co/yichengchen24/DataChef-32B) | 🚀 [HF Demo](https://huggingface.co/spaces/yichengchen24/DataChef) | 📄 [Paper]()
+🤗 [HF Models](https://huggingface.co/yichengchen24/DataChef-32B) | 🚀 [HF Demo](https://huggingface.co/spaces/yichengchen24/DataChef) | 📄 [Paper](https://arxiv.org/abs/2602.11089)
 
-Welecome to DataChef Project! Try our demo at 🔥[Huggingface](https://huggingface.co/spaces/yichengchen24/DataChef)!
+Welcome to the DataChef Project! Try our demo at 🔥[Huggingface](https://huggingface.co/spaces/yichengchen24/DataChef)!
 
 We will continue to update. Please stay tuned!
 
@@ -68,3 +68,14 @@ Outputs (for `config=test`):
 
 Useful flags:
 - `--timeout` (code execution), `--max_workers` (parallelism), `--parse_reasoning` (return LLM reasoning)
+
+## Citation
+If you find the content of this project helpful, please cite our paper as follows:
+```
+@article{chen2026datachef,
+  title={DataChef: Cooking Up Optimal Data Recipes for LLM Adaptation via Reinforcement Learning},
+  author={Chen, Yicheng and Ma, Zerun and Xie, Xinchen and Li, Yining and Chen, Kai},
+  journal={arXiv preprint arXiv:2602.11089},
+  year={2026}
+}
+```
